@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare GitLab Feature"
+  short_description: "Turn feature ideas into implementation-ready GitLab tasks"
+  default_prompt: "Use $prepare-gitlab-feature to complete this feature specification and prepare approved GitLab implementation tasks."
